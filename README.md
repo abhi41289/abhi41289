@@ -21,10 +21,9 @@
 ## Featured repositories
 - [enterprise-playwright-automation](https://github.com/abhi41289/enterprise-playwright-automation): TypeScript + Playwright + Docker framework with Page Object Model, builder and factory patterns, UI and API tests, and GitHub Actions CI
 - [PWPythonDemo](https://github.com/abhi41289/PWPythonDemo): Python + Playwright + Pytest framework with JSON-schema API contract tests and Allure reporting
-- [SpringBDD](https://github.com/abhi41289/SpringBDD): Java BDD framework (Cucumber, Spring Boot, TestNG) for microservice integration and regression tests
-- [frauddetection](https://github.com/abhi41289/frauddetection): machine-learning model for fraud detection
-- [eye-for-blind-iiitb-capstone-project](https://github.com/abhi41289/eye-for-blind-iiitb-capstone-project): IIIT Bangalore capstone, CNN + attention image captioning with speech output
-- [LendingCaseStudy](https://github.com/abhi41289/LendingCaseStudy): lending case study notebook
+- [SpringBDD](https://github.com/abhi41289/SpringBDD): Java BDD API tests for a Spring Boot service with Cucumber, RestAssured and JUnit, run in GitHub Actions
+
+ML coursework (IIIT Bangalore): [LendingCaseStudy](https://github.com/abhi41289/LendingCaseStudy), an EDA of loan default risk
 
 ## In progress
 - **playwright-ai-assertions:** LLM-powered semantic assertions for Playwright, for testing chatbots, summaries and other AI-generated content
