@@ -1,33 +1,100 @@
-# Hi, I'm Abhishek Raj P
+# Abhishek Raj P
 
-**Senior SDET & Test Automation Architect, now focused on AI Quality Engineering.**
-12 years in quality engineering across banking (BFSI), fintech and enterprise SaaS. Based in Hyderabad, open to roles in the UAE and remote.
+**Senior SDET & Test Automation Architect → AI Quality Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-raj-p-96032959/)
-[![Email](https://img.shields.io/badge/Email-p.abhishekraj%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:p.abhishekraj@gmail.com)
+12 years shipping quality systems across **BFSI, fintech, and enterprise SaaS**. I build automation that teams trust in CI — and I’m moving that same rigor into **LLM / agent evaluation** (outcome metrics, not vibes).
 
-## What I work on
-- **Test automation frameworks:** Playwright (TypeScript and Python), Selenium, WebdriverIO, REST Assured, Pytest, Jest
-- **CI/CD quality gates:** GitHub Actions, Jenkins, GitLab CI, Azure DevOps, Docker
-- **AI quality:** LLM evaluation, RAG testing, semantic assertions, prompt-injection testing
-- **Learning:** MSc in AI & ML (Liverpool John Moores University, in progress); Executive PG in ML & AI (IIIT Bangalore)
+Hyderabad, India · **Open to UAE and remote** · [Available for hire](mailto:p.abhishekraj@gmail.com)
 
-## Results at work
-- Cut regression cycle time by **40%** on a global banking programme by optimising about 1,000 test cases (TCS)
-- Maintain **600+** automated UI, API and end-to-end tests running in CI
-- Cut framework boilerplate by **60%** with AI-assisted test generation
-- Mentor **5+** QA engineers on framework design
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Raj_P-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-raj-p-96032959/)
+[![Email](https://img.shields.io/badge/Email-p.abhishekraj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:p.abhishekraj@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-abhi41289-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhi41289)
 
-## Featured repositories
-- [enterprise-playwright-automation](https://github.com/abhi41289/enterprise-playwright-automation): TypeScript + Playwright + Docker framework with Page Object Model, builder and factory patterns, UI and API tests, and GitHub Actions CI
-- [PWPythonDemo](https://github.com/abhi41289/PWPythonDemo): Python + Playwright + Pytest framework with JSON-schema API contract tests and Allure reporting
-- [SpringBDD](https://github.com/abhi41289/SpringBDD): Java BDD API tests for a Spring Boot service with Cucumber, RestAssured and JUnit, run in GitHub Actions
+---
 
-ML coursework (IIIT Bangalore): [LendingCaseStudy](https://github.com/abhi41289/LendingCaseStudy), an EDA of loan default risk
+### Recruiter snapshot
 
-## In progress
-- **playwright-ai-assertions:** LLM-powered semantic assertions for Playwright, for testing chatbots, summaries and other AI-generated content
-- **TaskMaster (private):** a study-planner product I'm building end to end, including its test strategy, CI quality gates and Playwright end-to-end suite
+| | |
+| --- | --- |
+| **Target roles** | AI Quality Engineer · SDET / Test Automation Architect · Forward-deployed QA for AI products |
+| **Strengths** | Playwright (TS & Python) · CI quality gates · LLM eval harnesses · BFSI domain |
+| **Impact** | −40% regression time on a global banking programme · 600+ UI/API/E2E tests in CI · −60% framework boilerplate via AI-assisted generation · Mentored 5+ QA engineers |
+| **Learning** | MSc AI & ML (LJMU, in progress) · Executive PG ML & AI (IIIT Bangalore) |
 
-## Experience
-TCS (2023 to now) · OvalEdge (2020 to 2023) · BondEvalue (2019 to 2020) · Mphasis, client HP, incl. onsite in Brisbane (2011 to 2015)
+---
+
+### Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [SLMForge](https://github.com/abhi41289/SLMForge)
+**AI quality · Python · Ollama / DeepEval / Promptfoo**
+
+Local-first harness that answers: *is this small model good enough for this agent step?* Scores product outcomes (false-heal rate, planted bugs) with hosted CI (lint, mypy, coverage, fixture selftests).
+
+</td>
+<td width="50%" valign="top">
+
+#### [enterprise-playwright-automation](https://github.com/abhi41289/enterprise-playwright-automation)
+**SDET · TypeScript · Playwright · Docker**
+
+Production-style UI + API framework: Page Object Model, builder/factory patterns, web vitals hooks, GitHub Actions CI.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [PWPythonDemo](https://github.com/abhi41289/PWPythonDemo)
+**SDET · Python · Playwright · Pytest**
+
+Zero-flakiness-oriented stack with JSON-schema API contracts, Allure reporting, and CI quality gates.
+
+</td>
+<td width="50%" valign="top">
+
+#### [SpringBDD](https://github.com/abhi41289/SpringBDD)
+**API · Java · Cucumber · RestAssured**
+
+BDD API suite for a Spring Boot service, wired for GitHub Actions regression.
+
+</td>
+</tr>
+</table>
+
+ML coursework: [LendingCaseStudy](https://github.com/abhi41289/LendingCaseStudy) — EDA on loan default risk (IIIT Bangalore).
+
+---
+
+### Stack recruiters usually search for
+
+`Playwright` `TypeScript` `Python` `Pytest` `Selenium` `WebdriverIO` `REST Assured` `Jest`  
+`GitHub Actions` `Jenkins` `GitLab CI` `Azure DevOps` `Docker`  
+`LLM evaluation` `RAG testing` `DeepEval` `Promptfoo` `Ollama` `semantic assertions`
+
+---
+
+### Building next
+
+- **[SLMForge](https://github.com/abhi41289/SLMForge)** — expand agent-stage eval rigor (repeats, CIs, more fixtures) and keep the public README / CI release-ready  
+- **playwright-ai-assertions** — LLM-backed semantic assertions for chatbots, summaries, and other generative UI  
+- **TaskMaster** (private) — full-stack study planner with Playwright E2E, CI gates, and a product-quality mindset end to end  
+
+---
+
+### Experience
+
+| Period | Org |
+| --- | --- |
+| 2023 – present | **TCS** — quality engineering on global banking programmes |
+| 2020 – 2023 | **OvalEdge** — data / enterprise SaaS quality |
+| 2019 – 2020 | **BondEvalue** — fintech |
+| 2011 – 2015 | **Mphasis** (client HP), including onsite in Brisbane |
+
+---
+
+### Let’s talk
+
+If you’re hiring for **AI quality**, **test architecture**, or a **senior SDET** who can own CI gates *and* evaluate agents/models — email [p.abhishekraj@gmail.com](mailto:p.abhishekraj@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/abhishek-raj-p-96032959/).
